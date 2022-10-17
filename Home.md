@@ -76,5 +76,5 @@
 -->
 ```
 ## Git Branch
-- **`master <- feature`**
+- **`master <- feature/*`**
 - `git switch -c <branch 명> develop`
